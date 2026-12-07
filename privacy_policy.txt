@@ -2,7 +2,7 @@ Privacy Policy
 Effective Date: 21.08.2025
 Last Updated: 07.12.2026
 Our Commitment to Your Privacy
-We are committed to protecting your privacy. This Privacy Policy explains our approach to data collection and use in connection with our [website/application/service] (the "Service").
+We are committed to protecting your privacy. This Privacy Policy explains our approach to data collection and use in connection with our apps and this website (the "Service").
 Information We Do NOT Collect
 We want to be absolutely clear: we do not collect, store, save, or use any personal information from our users. This includes, but is not limited to:
 
@@ -51,7 +51,7 @@ Because we do not collect any information, our Service is inherently safe for us
 International Users
 This no-data-collection policy applies to all users regardless of their location or jurisdiction.
 Changes to This Policy
-If we ever decide to change our data collection practices, we will update this Privacy Policy and notify users through [specify notification method, e.g., "prominent notice on our website"]. Any changes will only apply to information collected after the effective date of the updated policy.
+If we ever decide to change our data collection practices, we will update this Privacy Policy and notify users by publishing the updated policy on this page with a new "Last Updated" date. Any changes will only apply to information collected after the effective date of the updated policy.
 Contact Information
 If you have questions about this Privacy Policy or our privacy practices, you can contact us at:
 
