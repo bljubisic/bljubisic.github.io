@@ -1,6 +1,6 @@
 Privacy Policy
 Effective Date: 21.08.2025
-Last Updated: 21.08.2025
+Last Updated: 07.12.2026
 Our Commitment to Your Privacy
 We are committed to protecting your privacy. This Privacy Policy explains our approach to data collection and use in connection with our [website/application/service] (the "Service").
 Information We Do NOT Collect
@@ -23,14 +23,26 @@ No tracking mechanisms are employed
 No user accounts or profiles are created
 No analytics or monitoring tools collect your data
 
+The one exception is the Kickstart Exchange banner in Simple Orbit Simulator, described below, which contacts Kickstart Exchange's servers (not ours).
+
 Third-Party Services
-We do not integrate with any third-party services that would collect your personal information. We do not use:
+We do not integrate with any third-party services that would collect your personal information. Apart from the Kickstart Exchange banner described below, we do not use:
 
 Analytics platforms (such as Google Analytics)
 Social media plugins
-Advertising networks
+Advertising networks that track users
 Marketing tools
 Customer relationship management systems
+
+Kickstart Exchange in Simple Orbit Simulator
+Simple Orbit Simulator shows a cross-promotion banner from Kickstart Exchange, operated by Hudson Heavy Industries Ltd, at the bottom of its "What Am I Looking At?" screen. Kickstart Exchange matches apps, not people: it does not track users or devices or build profiles of them.
+
+To show the banner, the app sends Kickstart Exchange app-level information only: the app's Kickstart Exchange key, bundle identifier, platform, app and build version, SDK version, and App Store country. Release builds also send an Apple-signed proof that the app was installed from the App Store; Kickstart Exchange checks it and immediately discards it.
+Kickstart Exchange records which adverts were shown and tapped at app level, not linked to any person or device, and keeps these records for about 30 days.
+Requests pass through Cloudflare, which processes your IP address to deliver them. Kickstart Exchange does not store it or use it to identify anyone.
+If you tap an advert, the App Store opens on the advertised app's page. Apple may give that app's developer privacy-protected campaign results; Kickstart Exchange does not receive them.
+
+Neither we nor Kickstart Exchange sell this information. For full details, see the Kickstart Exchange privacy notice: https://exchange.kickstart.tools/privacy
 
 Data Security
 Since we do not collect any personal information, there is no personal data for us to secure, breach, or misuse. Your privacy is protected by design.
